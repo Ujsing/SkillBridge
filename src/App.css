@@ -1,0 +1,43 @@
+.header-middle{
+   flex-grow: 1;
+   max-width: 25%; 
+}
+
+@media (max-width: 50rem){
+    .searchbar{
+        display: none;
+    }
+    .header-middle{
+       flex-grow: 0;
+       margin-left: auto;
+       margin-right: 1.5rem;
+    }
+    .magic-text{
+        display: none;
+    }
+}
+
+.Container{
+    display: flex;
+    border: var(--color-red-500);
+    gap: 20px;
+}
+
+.Container > * {
+    border: var(--color-red-50);
+    position: relative;
+}
+.main-layout{
+    flex-grow: 1;
+    width: 82vw;
+}
+
+aside{
+    position: sticky;
+    /* height: calc(100vh - 70px); */
+}
+
+.scrollbar-hide{
+    scrollbar-width: none;
+    overflow-y: auto;
+}
